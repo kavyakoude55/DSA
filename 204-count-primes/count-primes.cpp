@@ -6,7 +6,7 @@ public:
         v[0] = false;
         v[1] = false;
 
-        for(int i=0; i*i<n; i++){
+        for(int i=0; i*i<=n; i++){
             if(v[i]){
                 for(int j=i*i; j<n; j+=i){
                     v[j] = false;
