@@ -1,12 +1,11 @@
-
 class Solution {
 public:
     int gcdOfOddEvenSums(int n) {
-        int odd = 0, even = 0;
-
-        for(int i = 1; i <= n; i++) {
-            odd += (2 * i - 1);
-            even += (2 * i);
+        int odd = 0;
+        int even = 0;
+        for(int i=1; i<2*n; i+=2){
+            odd += i;
+            even += i+1;
         }
 
         return __gcd(odd, even);
